@@ -1,0 +1,45 @@
+:root {
+  /* Fonts */
+  --font-display: 'Fredoka', 'Nunito', ui-rounded, 'SF Pro Rounded', system-ui, sans-serif;
+  --font-body: 'Nunito', ui-rounded, system-ui, sans-serif;
+
+  /* Sunlit Cartoon Craft-Desk Theme */
+  --bg-desk-top: #fff8eb;
+  --bg-desk-bottom: #fde9c9;
+  --bg-desk-dot: rgba(214, 157, 89, 0.14);
+  --surface-card: #ffffff;
+  --surface-cream: #fffdf8;
+  --surface-rail: rgba(255, 248, 232, 0.92);
+  --surface-rail-border: #ebd2a9;
+  --ink-primary: #3b2416;
+  --ink-secondary: #6d4c35;
+  --ink-outline: #231b26;
+
+  /* Shadows & 3D Bevels */
+  --shadow-card: 0 10px 24px rgba(107, 67, 25, 0.14), 0 3px 6px rgba(107, 67, 25, 0.08);
+  --shadow-card-hover: 0 16px 32px rgba(107, 67, 25, 0.2), 0 4px 10px rgba(107, 67, 25, 0.12);
+  --shadow-paper: 0 14px 34px rgba(84, 52, 20, 0.18), 0 3px 8px rgba(84, 52, 20, 0.1);
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Safe areas for iPad Home Screen PWA */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+/* Cozy Twilight-Lavender Nightmare Mode Craft-Desk */
+[data-variant='nightmare'] {
+  --bg-desk-top: #f2e9ff;
+  --bg-desk-bottom: #dcc9f8;
+  --bg-desk-dot: rgba(124, 77, 212, 0.14);
+  --surface-rail: rgba(246, 238, 255, 0.92);
+  --surface-rail-border: #cbb3ee;
+  --ink-primary: #2d1b4e;
+  --ink-secondary: #5a3d8a;
+  --shadow-card: 0 10px 24px rgba(66, 33, 128, 0.18), 0 3px 6px rgba(66, 33, 128, 0.1);
+  --shadow-paper: 0 16px 36px rgba(56, 26, 114, 0.22), 0 3px 8px rgba(56, 26, 114, 0.12);
+}
